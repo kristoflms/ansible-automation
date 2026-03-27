@@ -1,0 +1,13 @@
+---
+- name: Stage static network configuration
+  ansible.builtin.template:
+    src: netplan.yml.j2
+    dest: /etc/netplan/99-homelab-network.yaml
+    owner: root
+    group: root
+    mode: '0600'
+    backup: true
+
+- name: Validate Netplan configuration
+  ansible.builtin.command: netplan generate
+  changed_when: false

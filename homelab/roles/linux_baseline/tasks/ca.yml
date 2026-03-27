@@ -1,0 +1,9 @@
+---
+- name: Install homelab Root CA certificate
+  ansible.builtin.copy:
+    src: _.vandenborn.local.crt
+    dest: /usr/local/share/ca-certificates/_.vandenborn.local.crt
+    owner: root
+    group: root
+    mode: '0644'
+  notify: Refresh CA trust store

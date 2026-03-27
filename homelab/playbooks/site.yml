@@ -1,0 +1,4 @@
+---
+- ansible.builtin.import_playbook: ./linux_baseline.yml
+- ansible.builtin.import_playbook: ./linux_network.yml
+- ansible.builtin.import_playbook: ./linux_hardening.yml  

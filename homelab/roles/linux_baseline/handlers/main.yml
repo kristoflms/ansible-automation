@@ -1,0 +1,4 @@
+---
+- name: Refresh CA trust store
+  ansible.builtin.command: update-ca-certificates
+# handlers file for linux_baseline

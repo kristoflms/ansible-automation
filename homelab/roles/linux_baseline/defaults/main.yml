@@ -1,0 +1,9 @@
+---
+linux_baseline_packages:
+  - ca-certificates
+  - curl
+  - vim
+  - git
+  - jq
+  - dnsutils
+  - qemu-guest-agent

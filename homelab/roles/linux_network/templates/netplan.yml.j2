@@ -1,0 +1,12 @@
+network:
+  version: 2
+  ethernets:
+{% for name, iface in linux_network_interfaces.items() %}
+    {{ name }}:
+      dhcp4: {{ iface.dhcp4 | bool | lower }}
+      addresses: {{ iface.addresses | to_json }}
+      routes: {{ iface.routes | default([]) | to_json }}
+      nameservers:
+        addresses: {{ linux_network_dns_servers | to_json }}
+        search: {{ linux_network_dns_search_domains | to_json }}
+{% endfor %}

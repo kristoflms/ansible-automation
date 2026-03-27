@@ -1,0 +1,7 @@
+[linux]
+ubuntu-test01
+ubuntu-test02
+
+
+[linux:vars]
+ansible_user=ansible

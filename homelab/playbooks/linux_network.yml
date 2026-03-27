@@ -1,0 +1,8 @@
+---
+- name: Configure Linux networking
+  hosts: linux
+  become: true
+  serial: 1
+
+  roles:
+    - linux_network
